@@ -27,7 +27,9 @@ Research Discovery Explorer helps people find researchers by interests, expertis
 
 The home page introduces the search methods, offers example topics and links to cross-disciplinary research themes. Dataset counts describe the demonstration, not institutional performance.
 
-![Desktop home page with search controls, dataset counts and six research theme cards](../screenshots/home.png)
+
+<img width="1902" height="870" alt="image" src="https://github.com/user-attachments/assets/4e9f86f8-afb7-4bcf-a93a-09e7dc293b22" />
+
 
 *Home screen, offline preview. The visual identity is independent of any university.*
 
@@ -36,8 +38,8 @@ The home page introduces the search methods, offers example topics and links to 
 Results show the researcher’s name, department, biography, expertise, keywords and a relevant publication. Filters narrow results by department, research theme, expertise area and keyword. Query and filter choices are preserved in the URL.
 
 The screenshot shows four fictional profiles for **“historical archives”**. Offline preview matching is a simple all-term substring check, ordered alphabetically; its displayed relevance label should not be treated as evidence of PostgreSQL ranking.
+<img width="1887" height="857" alt="image" src="https://github.com/user-attachments/assets/9f88eb5f-a950-4a3a-b0ef-9f7e732a9cfd" />
 
-![Search for historical archives with four filters and four fictional Digital Humanities researcher cards](../screenshots/search.png)
 
 *Find Researchers, offline preview. Semantic scores appear only when the backend performs vector retrieval.*
 
@@ -49,7 +51,8 @@ Opening a result shows the complete biography, expertise, keywords, themes and p
 
 Explore summarises researchers by department, researchers by theme, common expertise and publications by year. Users can switch between the top ten expertise areas and all areas. Every chart has a data-table alternative.
 
-![Explore page with dataset totals and bar charts for departments, themes, expertise and publication years](../screenshots/explore.png)
+<img width="1897" height="872" alt="image" src="https://github.com/user-attachments/assets/09579c50-522e-4bea-8b20-bd8fc793c7af" />
+
 
 *Explore screen, offline preview. Researchers can belong to multiple themes and expertise areas, so category totals can exceed the number of people.*
 
